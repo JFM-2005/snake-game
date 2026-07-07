@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>贪吃蛇</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <header class="header">
+        <h1 class="title">贪吃蛇</h1>
+        <p class="subtitle">W A S D 控制方向</p>
+      </header>
+
+      <div class="stats">
+        <div class="stat">
+          <span class="stat-label">得分</span>
+          <span class="stat-value" id="score">0</span>
+        </div>
+        <div class="stat">
+          <span class="stat-label">最高</span>
+          <span class="stat-value" id="highScore">0</span>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button class="btn btn-secondary" id="pauseBtn" disabled>暂停</button>
+        <button class="btn btn-secondary" id="restartBtn" disabled>重新开始</button>
+      </div>
+
+      <div class="hint">
+        <p class="hint-title">操作说明</p>
+        <p><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> 移动方向</p>
+        <p><kbd>空格</kbd> 开始 / 暂停</p>
+      </div>
+    </aside>
+
+    <section class="game-area">
+      <div class="board-wrap" id="boardWrap">
+        <canvas id="gameCanvas"></canvas>
+        <div class="overlay" id="overlay">
+          <div class="overlay-content">
+            <h2 id="overlayTitle">准备开始</h2>
+            <p id="overlayMessage">按空格或点击开始</p>
+            <button class="btn" id="startBtn">开始游戏</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
